@@ -40,12 +40,21 @@ if (isset($_GET["error"])) {
             break;
     }
 }
+//Create database users;
+//use users ;
+//CREATE TABLE student (id INT PRIMARY KEY AUTO_INCREMENT NOT NULL,login VARCHAR(60) UNIQUE NOT NULL,mdp CHAR(60) NOT NULL);
+
+//INSERT INTO student (login, mdp) VALUES
+//('lucas.martin', SHA1('azerty123')),
+//('emma.bernard', SHA1('soleil2026')),
+//('hugo.dubois', SHA1('motdepasse')),
+//('chloe.thomas', SHA1('admin1234')),
+//('nathan.robert', SHA1('secret99'));
+
+
 
 ?>
 
 </body>
 </html>
-
-
-
 
